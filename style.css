@@ -6,7 +6,7 @@ body {
 }
 header {
   text-align: center;
-  border-bottom: 1px solid grey;
+  border-bottom: 1px solid #a6a6a6;
   padding: 20px;
 }
 .hh1 {
@@ -14,13 +14,48 @@ header {
   font-weight: 900;
   font-size: 35px;
 }
-main{
-margin: 30px 40px;
-display: flex;
+main {
+  margin: 30px 40px;
+  display: flex;
+  margin-bottom: 50px;
+}
+.img {
+  width: 650px;
+  border-radius: 6px;
+}
+.p1 {
+  font-weight: 900;
+  color: black;
+  font-size: 25px;
+  padding: 5px;
+}
+.p2 {
+  color: gray;
+}
+.p3 {
+  color: black;
+  font-weight: 500;
+}
+a {
+  color: #4f7a28;
+}
+.sec1 {
+  margin: 20px;
+  margin-top: 0;
+}
+.art3 {
+  background-color: #edf3df;
+  padding: 10px;
+  margin-top: 20px;
+color: black;
+font-size: 20px;
+width: 200px;
+border-radius: 6px;
+margin-left: 30px;
 }
 
+.art3 p{
+color: black;
+font-weight: 900;
 
-
-
-
-
+}
